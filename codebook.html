@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Bilingual codebook for the five translation strategies used in the Book of Songs reduplication corpus."
+    />
+    <meta name="theme-color" content="#f4efe5" />
+    <title>Codebook · Repetition across the Book of Songs</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script src="./assets/site.js" defer></script>
+  </head>
+  <body data-locale="en" data-page="codebook">
+    <a class="skip-link lang-en" href="#main-content">Skip to content</a>
+    <a class="skip-link lang-zh-hant" href="#main-content">跳至主要內容</a>
+
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="./index.html" aria-label="Repetition across the Book of Songs — home">
+          <span class="brand-mark" aria-hidden="true">詩</span>
+          <span class="brand-copy">
+            <strong>Repetition across the Book of Songs</strong>
+            <small>Arthur Waley · WenQiao corpus</small>
+          </span>
+        </a>
+        <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation" data-site-nav>
+          <a href="./index.html" data-nav="index.html"><span class="lang-en">Overview</span><span class="lang-zh-hant">總覽</span></a>
+          <a href="./explorer.html" data-nav="explorer.html"><span class="lang-en">Corpus explorer</span><span class="lang-zh-hant">語料探索</span></a>
+          <a href="./report.html" data-nav="report.html"><span class="lang-en">Learning report</span><span class="lang-zh-hant">學習報告</span></a>
+          <a href="./codebook.html" data-nav="codebook.html"><span class="lang-en">Codebook</span><span class="lang-zh-hant">編碼手冊</span></a>
+          <a href="./ai-use.html" data-nav="ai-use.html"><span class="lang-en">AI use</span><span class="lang-zh-hant">AI 使用</span></a>
+        </nav>
+        <button class="language-toggle" type="button" data-language-toggle aria-label="Switch to Traditional Chinese">繁中</button>
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <header class="page-hero">
+        <p class="breadcrumb">
+          <a href="./index.html"><span class="lang-en">Overview</span><span class="lang-zh-hant">總覽</span></a>
+          <span aria-hidden="true"> / </span>
+          <span class="lang-en">Codebook</span>
+          <span class="lang-zh-hant">編碼手冊</span>
+        </p>
+        <h1>
+          <span class="lang-en">A codebook for contextual decisions</span>
+          <span class="lang-zh-hant">面向語境判斷的編碼手冊</span>
+        </h1>
+        <p>
+          <span class="lang-en">
+            Version 1.3 · Web edition synchronized with the final 557-entry corpus · 30 November
+            2026
+          </span>
+          <span class="lang-zh-hant">
+            版本 1.3 · 網站版已同步最終 557 條語料 · 2026 年 11 月 30 日
+          </span>
+        </p>
+      </header>
+
+      <section class="codebook-intro" aria-labelledby="purpose-title">
+        <div class="narrow">
+          <h2 id="purpose-title">
+            <span class="lang-en">Purpose and scope</span>
+            <span class="lang-zh-hant">目的與範圍</span>
+          </h2>
+          <div class="lang-en">
+            <p>
+              This codebook identifies the main textual treatment of each expressive
+              <strong>AA reduplicative form</strong> in Arthur Waley's English translation. It is
+              used for descriptive analysis, search, and statistics; it does not rank the
+              translation or infer intentions that the text does not support.
+            </p>
+            <p>
+              The unit is one occurrence of a reduplicative form inside an aligned Chinese–English
+              segment. A form is eligible when the repeated character sequence has an expressive
+              function such as sound imitation, description, emotion, or rhythm. Names, proper
+              nouns, accidental repetitions, and repeated characters without a defensible
+              expressive function are excluded. If one Chinese segment contains two independently
+              analysable forms, two records are created; the <code>key_term</code> field identifies
+              the form being judged.
+            </p>
+            <p>
+              Alignment is checked before classification. A missing English line, truncation, or
+              uncertain correspondence is a data-quality issue, not evidence of omission. The five
+              categories below are mutually exclusive main labels.
+            </p>
+          </div>
+          <div class="lang-zh-hant">
+            <p>
+              本手冊用於判斷 Arthur Waley 英譯本中每個具表達功能的<strong>AA 型疊詞</strong>之主要文本處理方式，供描述性分析、檢索與統計使用；不用以評價譯本優劣，也不推測文本無法支持的譯者意圖。
+            </p>
+            <p>
+              分析單位是已對齊中英句段中的一個疊詞用例。只有重複字串在句中承擔擬聲、描寫、情緒或節奏等表達功能時才納入。人名、專名、偶然重字，以及難以確立表達功能的重字均排除。若同一中文句段有兩個可獨立判斷的疊詞，建立兩條記錄，並以 <code>key_term</code> 標明本次判定的形式。
+            </p>
+            <p>
+              編碼前先核對中英對齊。英文漏行、截斷或對應不明屬於資料品質問題，不能當成「省略」證據。以下五類互斥，每條只取一個主要類別。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="framework-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="lang-en">Framework</span><span class="lang-zh-hant">框架</span></p>
+            <h2 id="framework-title"><span class="lang-en">Five operational categories</span><span class="lang-zh-hant">五個操作性類別</span></h2>
+          </div>
+          <p>
+            <span class="lang-en">
+              The labels describe observable choices. Theoretical sources supply an analytical
+              angle; the decision rules below govern the actual annotation.
+            </span>
+            <span class="lang-zh-hant">
+              各標籤描述可觀察的文本選擇。理論來源提供分析角度，實際編碼則以下列判定規則為準。
+            </span>
+          </p>
+        </div>
+        <div class="table-wrap">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th scope="col"><span class="lang-en">Code</span><span class="lang-zh-hant">代碼</span></th>
+                <th scope="col"><span class="lang-en">Category</span><span class="lang-zh-hant">類別</span></th>
+                <th scope="col"><span class="lang-en">Core test</span><span class="lang-zh-hant">核心判準</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>ONO</td><td><span class="lang-en">Onomatopoeic correspondence</span><span class="lang-zh-hant">擬聲對應</span></td><td><span class="lang-en">A sound function in the source meets a recognisable sound response in the target.</span><span class="lang-zh-hant">原文具聲音功能，譯文亦有可辨識的聲音回應。</span></td></tr>
+              <tr><td>REP</td><td><span class="lang-en">Formal repetition</span><span class="lang-zh-hant">形式重複對應</span></td><td><span class="lang-en">A non-onomatopoeic form is answered by meaningful adjacent repetition in English.</span><span class="lang-zh-hant">非擬聲疊詞由英文中有意義的相鄰重複形式回應。</span></td></tr>
+              <tr><td>LIT</td><td><span class="lang-en">Semantic literal</span><span class="lang-zh-hant">語義直譯</span></td><td><span class="lang-en">Ordinary English wording carries the lexical meaning without stronger formal evidence.</span><span class="lang-zh-hant">普通英文措辭表達詞義，且無更強的形式證據。</span></td></tr>
+              <tr><td>RHY</td><td><span class="lang-en">Prosodic compensation</span><span class="lang-zh-hant">韻律補償</span></td><td><span class="lang-en">Rhyme, alliteration, parallelism, stress, or rhythm compensates at another point.</span><span class="lang-zh-hant">以押韻、頭韻、排比、重音或節奏在另一位置補償。</span></td></tr>
+              <tr><td>OMI</td><td><span class="lang-en">Omission</span><span class="lang-zh-hant">省略</span></td><td><span class="lang-en">After secure alignment, no trace of the form's meaning or expressive force remains.</span><span class="lang-zh-hant">確認對齊後，形式之意義或表達力度已無痕跡。</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="categories-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="lang-en">Definitions</span><span class="lang-zh-hant">類別定義</span></p>
+            <h2 id="categories-title"><span class="lang-en">Name, theory, rule, and boundary</span><span class="lang-zh-hant">名稱、理論、規則與邊界</span></h2>
+          </div>
+        </div>
+        <div class="codebook-grid">
+          <article class="codebook-category lang-en">
+            <header><span class="codebook-code">ONO</span><h3>Onomatopoeic correspondence</h3></header>
+            <dl class="codebook-fields">
+              <dt>Definition</dt><dd>The source form imitates a natural, animal, mechanical, or exclamatory sound, and the target supplies a recognisable sound word or sound effect.</dd>
+              <dt>Theory source</dt><dd>Boase-Beier (2006) on a text's audible style; Nänny and Fischer (1999) on form–meaning iconicity.</dd>
+              <dt>Decision rule</dt><dd>First establish a sound function in the source. Then identify a sound word, interjection, or describable sound effect in the target. Code ONO only when both ends have evidence.</dd>
+              <dt>Positive example</dt><dd>「呦呦鹿鳴」 → “Yu, yu, cry the deer” (TB-221). “Yu, yu” answers the deer's call and “cry” marks the sound event.</dd>
+              <dt>Negative example</dt><dd>「采采卷耳」 → “THICK grows the cocklebur” (TB-005). 采采 describes a state or action here; it is not sound imitation.</dd>
+              <dt>Boundary case</dt><dd>「肅肅」 must be read by context. In 「肅肅兔罝」 it may describe orderly placement and remain LIT; if the English supplies “Suk, suk” to represent a wing sound, ONO is possible.</dd>
+              <dt>Excluded</dt><dd>Do not infer sound merely from the repeated graph. Do not code web truncation as sound imitation.</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-zh-hant">
+            <header><span class="codebook-code">ONO</span><h3>擬聲對應</h3></header>
+            <dl class="codebook-fields">
+              <dt>定義</dt><dd>原文疊詞模擬自然聲、動物叫聲、器物聲或感嘆聲，譯文以可辨識的聲音詞或聲音效果回應。</dd>
+              <dt>理論依據</dt><dd>Boase-Beier（2006）論文本的聲音風格；Nänny 與 Fischer（1999）論形式與意義的象似性。</dd>
+              <dt>判定規則</dt><dd>先確認原文具有聲音功能，再在譯文找出聲音詞、感嘆詞或可描述的聲音效果；兩端均有證據時才記 ONO。</dd>
+              <dt>正例</dt><dd>「呦呦鹿鳴」→ “Yu, yu, cry the deer”（TB-221）。“Yu, yu”回應鹿鳴，“cry”明示聲音事件。</dd>
+              <dt>反例</dt><dd>「采采卷耳」→ “THICK grows the cocklebur”（TB-005）。此處「采采」描寫狀態或動作，不是擬聲。</dd>
+              <dt>邊界案例</dt><dd>「肅肅」須看語境。「肅肅兔罝」可表整齊穩妥，記 LIT；若英文以 “Suk, suk” 描寫鳥翼聲，才可考慮 ONO。</dd>
+              <dt>排除條件</dt><dd>不能只因字形重複便推斷聲音；網頁截斷亦不得當成擬聲。</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-en">
+            <header><span class="codebook-code">REP</span><h3>Formal repetition</h3></header>
+            <dl class="codebook-fields">
+              <dt>Definition</dt><dd>The source form is not onomatopoeic, but the translator repeats a meaningful word or phrase at the corresponding point, creating a formal echo of the Chinese reduplication.</dd>
+              <dt>Theory source</dt><dd>Nänny and Fischer (1999) on form–meaning resemblance; Boase-Beier (2006) on observable stylistic form.</dd>
+              <dt>Decision rule</dt><dd>After excluding ONO, establish meaningful adjacent repetition in the corresponding translation. The repetition must be compatible with the form's meaning; accidental repetition of function words does not qualify.</dd>
+              <dt>Positive example</dt><dd>「悠悠我思」 → “Long, long my thoughts” (TB-052); 「泛泛其景」 → “Floating, floating far away” (TB-068).</dd>
+              <dt>Negative example</dt><dd>「蒹葭蒼蒼」 → “THICK grow the rush leaves” (TB-183). The meaning remains, but there is no adjacent repetition.</dd>
+              <dt>Boundary case</dt><dd>「燕燕于飛」 → “Swallow, swallow on your flight” (TB-049). The repetition is a meaningful noun rather than a sound, so REP is preferred over ONO.</dd>
+              <dt>Excluded</dt><dd>Do not code REP merely because two identical words happen to appear elsewhere in a long English passage.</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-zh-hant">
+            <header><span class="codebook-code">REP</span><h3>形式重複對應</h3></header>
+            <dl class="codebook-fields">
+              <dt>定義</dt><dd>原文疊詞不是擬聲，但譯者在對應位置重複一個實義詞或短語，使英文形式與中文疊詞構成有意義的呼應。</dd>
+              <dt>理論依據</dt><dd>Nänny 與 Fischer（1999）論形式與意義的呼應；Boase-Beier（2006）論可觀察的文體形式。</dd>
+              <dt>判定規則</dt><dd>排除 ONO 後，在對應譯文確認有意義的相鄰重複；重複須與該形式之意義相容，功能詞的偶然重複不算。</dd>
+              <dt>正例</dt><dd>「悠悠我思」→ “Long, long my thoughts”（TB-052）；「泛泛其景」→ “Floating, floating far away”（TB-068）。</dd>
+              <dt>反例</dt><dd>「蒹葭蒼蒼」→ “THICK grow the rush leaves”（TB-183）。詞義仍在，但沒有相鄰重複。</dd>
+              <dt>邊界案例</dt><dd>「燕燕于飛」→ “Swallow, swallow on your flight”（TB-049）。重複的是實義名詞而非聲音，因此記 REP 而非 ONO。</dd>
+              <dt>排除條件</dt><dd>不能只因長段英文中偶然出現兩個相同詞便記為 REP。</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-en">
+            <header><span class="codebook-code">LIT</span><h3>Semantic literal</h3></header>
+            <dl class="codebook-fields">
+              <dt>Definition</dt><dd>The target expresses the reduplicative form's lexical meaning through ordinary English wording without preserving adjacent repetition or showing a specific, defensible prosodic compensation.</dd>
+              <dt>Theory source</dt><dd>Vinay and Darbelnet (1995) on literal translation and shifts; Baker (2011) on lexical meaning and context.</dd>
+              <dt>Decision rule</dt><dd>Use LIT only when ONO, REP, and RHY are unsupported and a related ordinary meaning remains. If no meaning or expressive trace is visible after alignment is verified, consider OMI.</dd>
+              <dt>Positive example</dt><dd>「桃之夭夭」 → “BUXOM is the peach-tree”; 「灼灼其華」 → “How its flowers blaze!”</dd>
+              <dt>Negative example</dt><dd>If 「泛泛其景」 becomes “Floating, floating far away”, the adjacent meaningful repetition outranks LIT; code REP.</dd>
+              <dt>Boundary case</dt><dd>「蒼蒼」 may become grey, green, or thick according to context. If the selected meaning fits and no stronger sound or formal pattern is present, code LIT.</dd>
+              <dt>Excluded</dt><dd>“Literal” does not mean word-for-word identity. It identifies a mainly semantic response without a stronger formal claim.</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-zh-hant">
+            <header><span class="codebook-code">LIT</span><h3>語義直譯</h3></header>
+            <dl class="codebook-fields">
+              <dt>定義</dt><dd>譯文以普通英文措辭表達疊詞的詞義，沒有保留相鄰重複，也沒有可具體指認的韻律補償。</dd>
+              <dt>理論依據</dt><dd>Vinay 與 Darbelnet（1995）論直譯與調節；Baker（2011）論詞義與語境。</dd>
+              <dt>判定規則</dt><dd>只有在 ONO、REP 與 RHY 均無支持，且譯文仍表達相關普通詞義時記 LIT；對齊確認後若意義與表達痕跡均消失，再考慮 OMI。</dd>
+              <dt>正例</dt><dd>「桃之夭夭」→ “BUXOM is the peach-tree”；「灼灼其華」→ “How its flowers blaze!”</dd>
+              <dt>反例</dt><dd>若「泛泛其景」譯為 “Floating, floating far away”，有意義的相鄰重複優先於 LIT，應記 REP。</dd>
+              <dt>邊界案例</dt><dd>「蒼蒼」可依語境譯為 grey、green 或 thick；只要所選詞義與語境相容，且沒有更強的聲音或形式證據，便記 LIT。</dd>
+              <dt>排除條件</dt><dd>「直譯」不要求逐字相同；它指主要以語義回應，而沒有足以成立的其他形式主張。</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-en">
+            <header><span class="codebook-code">RHY</span><h3>Prosodic compensation</h3></header>
+            <dl class="codebook-fields">
+              <dt>Definition</dt><dd>The translation does not directly reproduce the Chinese reduplication but uses rhyme, alliteration, parallelism, stress, or rhythm elsewhere to compensate for its poetic function.</dd>
+              <dt>Theory source</dt><dd>Holmes (1988) on formal choices in poetry translation; Harvey (1995) on a descriptive framework for compensation.</dd>
+              <dt>Decision rule</dt><dd>Exclude ONO and REP first. Point to a concrete sound or rhythmic structure and explain how it substitutes for the repeated form's function. “It sounds poetic” is not enough.</dd>
+              <dt>Positive example</dt><dd>「振振君子，歸哉歸哉」 → “Come back to me, come back.” The repeated call creates a rhythmic return in the line.</dd>
+              <dt>Negative example</dt><dd>「悠悠我思」 → “Long, long my thoughts” directly repeats a meaningful word, so REP outranks RHY.</dd>
+              <dt>Boundary case</dt><dd>For 「采采芣苢」, a sustained repeated action frame such as “Here we go…” may support RHY if it has a clear rhythmic function; otherwise use LIT.</dd>
+              <dt>Excluded</dt><dd>General fluency, line breaks, or subjective impressions are not sufficient evidence of compensation.</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-zh-hant">
+            <header><span class="codebook-code">RHY</span><h3>韻律補償</h3></header>
+            <dl class="codebook-fields">
+              <dt>定義</dt><dd>譯文沒有直接複製中文疊詞，但以押韻、頭韻、排比、重音或節奏在另一位置補償其詩性功能。</dd>
+              <dt>理論依據</dt><dd>Holmes（1988）論詩歌翻譯的形式取捨；Harvey（1995）提供描述補償的框架。</dd>
+              <dt>判定規則</dt><dd>先排除 ONO 與 REP，再指出具體的聲音或節奏結構，並說明它如何替代原疊詞的功能；只說「有詩意」不足以成立。</dd>
+              <dt>正例</dt><dd>「振振君子，歸哉歸哉」→ “Come back to me, come back.” 重複呼喚形成詩行中的節奏回返。</dd>
+              <dt>反例</dt><dd>「悠悠我思」→ “Long, long my thoughts” 直接重複實義詞，因此 REP 優先於 RHY。</dd>
+              <dt>邊界案例</dt><dd>「采采芣苢」若整段持續使用 “Here we go…” 等反覆動作框架，且具明確節奏功能，可考慮 RHY；否則記 LIT。</dd>
+              <dt>排除條件</dt><dd>一般流暢度、換行或主觀感受，均不足以證明韻律補償。</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-en">
+            <header><span class="codebook-code">OMI</span><h3>Omission</h3></header>
+            <dl class="codebook-fields">
+              <dt>Definition</dt><dd>In a securely aligned target, no recognisable trace of the form's lexical meaning, emotional force, or sound effect remains; the translator compresses, generalises, or deletes it.</dd>
+              <dt>Theory source</dt><dd>Hervey and Higgins (1992) on deletion and compensation; Baker (2011) on meaning and expressive effect.</dd>
+              <dt>Decision rule</dt><dd>First exclude misalignment, truncation, and loading failure. Code OMI only when the target has neither a corresponding meaning nor a concrete sound or rhythmic compensation.</dd>
+              <dt>Positive example</dt><dd>「威儀棣棣，不可選也」 → “It cannot be folded away.” After source checking, no visible trace of 棣棣 remains (TB-047).</dd>
+              <dt>Negative example</dt><dd>「赳赳武夫」 → “Stout-hearted are the warriors.” The English retains courage and strength, so OMI is not appropriate.</dd>
+              <dt>Boundary case</dt><dd>「其鳴喈喈」 normally invites a bird-sound treatment. If no bird sound arises, inspect the alignment before choosing OMI.</dd>
+              <dt>Excluded</dt><dd>Never use OMI to hide a missing line, broken parser output, or an uncertain source match.</dd>
+            </dl>
+          </article>
+
+          <article class="codebook-category lang-zh-hant">
+            <header><span class="codebook-code">OMI</span><h3>省略</h3></header>
+            <dl class="codebook-fields">
+              <dt>定義</dt><dd>在已可靠對齊的譯文中，該形式之詞義、情感力度或聲音效果沒有可辨識痕跡；譯者選擇壓縮、概括或刪除。</dd>
+              <dt>理論依據</dt><dd>Hervey 與 Higgins（1992）論刪略與補償；Baker（2011）論詞義與表達效果。</dd>
+              <dt>判定規則</dt><dd>先排除錯配、截斷與載入失敗；只有譯文既無對應詞義，也無具體聲音或節奏補償時，才記 OMI。</dd>
+              <dt>正例</dt><dd>「威儀棣棣，不可選也」→ “It cannot be folded away.” 經來源核對後，譯文沒有「棣棣」的可見痕跡（TB-047）。</dd>
+              <dt>反例</dt><dd>「赳赳武夫」→ “Stout-hearted are the warriors.” 英文保留勇敢剛強之義，不能記 OMI。</dd>
+              <dt>邊界案例</dt><dd>「其鳴喈喈」通常宜處理鳥鳴；若英文沒有鳥鳴，先核查對齊，再考慮 OMI。</dd>
+              <dt>排除條件</dt><dd>絕不能以 OMI 掩蓋漏行、解析錯誤或來源對應不明。</dd>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="procedure-title">
+        <div class="narrow">
+          <p class="eyebrow"><span class="lang-en">Procedure</span><span class="lang-zh-hant">程序</span></p>
+          <h2 id="procedure-title"><span class="lang-en">Decision order and pilot</span><span class="lang-zh-hant">判定順序與試編碼</span></h2>
+          <div class="lang-en">
+            <ol class="numbered-list">
+              <li>Check the Chinese source, English target, chapter, group ID, segment ID, and occurrence. Stop if the pair is unreliable.</li>
+              <li>If the source has a sound function and the target has a recognisable sound response, code <strong>ONO</strong>.</li>
+              <li>If the form is non-onomatopoeic and meaningful adjacent repetition answers it, code <strong>REP</strong>.</li>
+              <li>If no meaning or expressive trace remains after secure alignment, code <strong>OMI</strong>.</li>
+              <li>If the meaning remains and a concrete rhyme, alliteration, parallelism, stress, or rhythm feature compensates elsewhere, code <strong>RHY</strong>.</li>
+              <li>If ordinary English wording carries the meaning without stronger formal evidence, code <strong>LIT</strong>.</li>
+            </ol>
+            <p>
+              A 30-entry pilot used seed 20261127. Two unusable source pairs were removed. The
+              pilot exposed alignment and multi-form tracking as the main risks, so the codebook
+              added a strict <code>key_term</code> rule and an exclusion rule for broken source
+              pairs. The five categories were retained.
+            </p>
+            <p>
+              A later manual-check sample used seed 20261130. The final corpus contains 557 records,
+              of which 50 are marked <code>human_checked = yes</code>. Four sampled candidates had
+              no reliable Waley alignment and were removed together with twelve associated records
+              from unusable passages; replacement candidates were checked. The final 50-entry
+              review log records 45 entries as correct and five as corrected after review. Broken
+              alignment was not recoded as OMI.
+            </p>
+          </div>
+          <div class="lang-zh-hant">
+            <ol class="numbered-list">
+              <li>核對中文原文、英文譯文、篇章、group ID、segment ID 與出現序號；配對不可靠時停止編碼。</li>
+              <li>原文具聲音功能且譯文有可辨識的聲音回應時，記 <strong>ONO</strong>。</li>
+              <li>該形式非擬聲，而譯文以有意義的相鄰重複回應時，記 <strong>REP</strong>。</li>
+              <li>可靠對齊後，意義與表達痕跡均不存在時，記 <strong>OMI</strong>。</li>
+              <li>意義仍在，且其他位置有具體押韻、頭韻、排比、重音或節奏特徵可補償時，記 <strong>RHY</strong>。</li>
+              <li>普通英文措辭表達意義，且沒有更強形式證據時，記 <strong>LIT</strong>。</li>
+            </ol>
+            <p>
+              首輪以種子 20261127 抽取 30 條試編碼，其中 2 個不可用來源配對被刪除。試測顯示主要風險在於來源對齊與同句多個形式的定位，因此手冊新增嚴格的 <code>key_term</code> 規則及錯誤來源配對的排除規則；五個類別保持不變。
+            </p>
+            <p>
+              其後人工核驗樣本使用種子 20261130。最終語料共 557 條，其中 50 條標記為 <code>human_checked = yes</code>。4 條抽樣候選沒有可靠的 Waley 對應，連同同一批不可用句段中的 12 條關聯記錄一併刪除；另行核驗替換候選。最終 50 條核驗表記錄 45 條為正確、5 條經修正。錯誤對齊不得改記為 OMI。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="log-title">
+        <div>
+          <p class="eyebrow"><span class="lang-en">Revision log</span><span class="lang-zh-hant">修訂記錄</span></p>
+          <h2 id="log-title"><span class="lang-en">What changed, and why</span><span class="lang-zh-hant">修改了什麼，以及為什麼</span></h2>
+          <div class="table-wrap">
+            <table class="report-table">
+              <thead>
+                <tr>
+                  <th scope="col"><span class="lang-en">Version</span><span class="lang-zh-hant">版本</span></th>
+                  <th scope="col"><span class="lang-en">Date</span><span class="lang-zh-hant">日期</span></th>
+                  <th scope="col"><span class="lang-en">Change</span><span class="lang-zh-hant">修改內容</span></th>
+                  <th scope="col"><span class="lang-en">Reason / effect</span><span class="lang-zh-hant">原因／影響</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1.0</td><td>2026-11-28</td>
+                  <td><span class="lang-en">Established five categories, decision order, examples, and pilot procedure.</span><span class="lang-zh-hant">建立五個類別、判定順序、示例與試測程序。</span></td>
+                  <td><span class="lang-en">Provide a consistent basis for the 30-entry codebook pilot.</span><span class="lang-zh-hant">為 30 條編碼手冊試測提供一致依據。</span></td>
+                </tr>
+                <tr>
+                  <td>1.1</td><td>2026-11-29</td>
+                  <td><span class="lang-en">Clarified <code>key_term</code> judgement and source-alignment exclusion; documented pilot findings.</span><span class="lang-zh-hant">釐清 <code>key_term</code> 判定與來源錯配排除；記錄試測結果。</span></td>
+                  <td><span class="lang-en">Pilot showed the main risks were alignment and locating one form among several, not category collapse.</span><span class="lang-zh-hant">試測顯示主要風險是對齊與同句多形式定位，而非類別失效。</span></td>
+                </tr>
+                <tr>
+                  <td>1.2</td><td>2026-11-29</td>
+                  <td><span class="lang-en">Synchronised quality-control results; removed records without reliable Waley counterparts.</span><span class="lang-zh-hant">同步質控結果；刪除沒有可靠 Waley 對應的記錄。</span></td>
+                  <td><span class="lang-en">Broken source pairs could not support translation-strategy evidence.</span><span class="lang-zh-hant">錯誤來源配對不能支持翻譯策略證據。</span></td>
+                </tr>
+                <tr>
+                  <td>1.3</td><td>2026-11-30</td>
+                  <td><span class="lang-en">Published the website edition and aligned all counts with the final termbase: 557 records and 50 checked entries.</span><span class="lang-zh-hant">發佈網站版，並使所有數字與最終術語庫一致：557 條記錄、50 條已核驗詞條。</span></td>
+                  <td><span class="lang-en">The public Codebook, corpus, report, and visualizations must describe the same locked data state. No category definition changed.</span><span class="lang-zh-hant">公開手冊、語料、報告與視覺化必須描述同一份鎖定資料；類別定義不變。</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="codebook-references-title">
+        <div class="narrow">
+          <p class="eyebrow"><span class="lang-en">References</span><span class="lang-zh-hant">參考文獻</span></p>
+          <h2 id="codebook-references-title"><span class="lang-en">Sources used in the rules</span><span class="lang-zh-hant">規則所依據的來源</span></h2>
+          <ul class="reference-list">
+            <li>Baker, M. (2011). <em>In Other Words: A Coursebook on Translation</em> (2nd ed.). Routledge.</li>
+            <li>Boase-Beier, J. (2006). <em>Stylistic Approaches to Translation</em>. Routledge.</li>
+            <li>Cheng, C. (2026). <em>Week 12: Codebook</em> [Course handout]. The Chinese University of Hong Kong.</li>
+            <li>Harvey, K. (1995). A descriptive framework for compensation. <em>The Translator, 1</em>(1), 65–86. https://doi.org/10.1080/13556509.1995.10798950</li>
+            <li>Hervey, S., &amp; Higgins, I. (1992). <em>Thinking Translation: A Course in Translation Method, French to English</em>. Routledge.</li>
+            <li>Holmes, J. S. (1988). <em>Translated! Papers on Literary Translation and Translation Studies</em>. Rodopi.</li>
+            <li>Nänny, M., &amp; Fischer, O. (Eds.). (1999). <em>Form Miming Meaning: Iconicity in Language and Literature</em>. John Benjamins.</li>
+            <li>Vinay, J.-P., &amp; Darbelnet, J. (1995). <em>Comparative Stylistics of French and English: A Methodology for Translation</em> (J. C. Sager &amp; M.-J. Hamel, Trans.). John Benjamins. (Original work published 1958)</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Repetition across the Book of Songs · 《詩經》疊詞英譯辨析</strong>
+          <p class="footer-credit">
+            <span class="lang-en">Codebook version 1.3 · 30 November 2026 · Corpus: 557 entries, 50 manually checked.</span>
+            <span class="lang-zh-hant">編碼手冊版本 1.3 · 2026 年 11 月 30 日 · 語料：557 條，50 條已人工核驗。</span>
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="./explorer.html"><span class="lang-en">Apply the codebook</span><span class="lang-zh-hant">使用編碼手冊</span></a>
+          <a href="./report.html#method"><span class="lang-en">Method</span><span class="lang-zh-hant">方法</span></a>
+          <a href="./ai-use.html"><span class="lang-en">AI declaration</span><span class="lang-zh-hant">AI 使用聲明</span></a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

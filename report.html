@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Learning report for a corpus study of reduplication in Arthur Waley's translation of the Book of Songs."
+    />
+    <meta name="theme-color" content="#f4efe5" />
+    <title>Learning report · Repetition across the Book of Songs</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script src="./assets/data-loader.js" defer></script>
+    <script src="./assets/site.js" defer></script>
+    <script src="./assets/report.js" defer></script>
+  </head>
+  <body data-locale="en" data-page="report">
+    <a class="skip-link lang-en" href="#main-content">Skip to content</a>
+    <a class="skip-link lang-zh-hant" href="#main-content">跳至主要內容</a>
+
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="./index.html" aria-label="Repetition across the Book of Songs — home">
+          <span class="brand-mark" aria-hidden="true">詩</span>
+          <span class="brand-copy">
+            <strong>Repetition across the Book of Songs</strong>
+            <small>Arthur Waley · WenQiao corpus</small>
+          </span>
+        </a>
+        <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation" data-site-nav>
+          <a href="./index.html" data-nav="index.html"><span class="lang-en">Overview</span><span class="lang-zh-hant">總覽</span></a>
+          <a href="./explorer.html" data-nav="explorer.html"><span class="lang-en">Corpus explorer</span><span class="lang-zh-hant">語料探索</span></a>
+          <a href="./report.html" data-nav="report.html"><span class="lang-en">Learning report</span><span class="lang-zh-hant">學習報告</span></a>
+          <a href="./codebook.html" data-nav="codebook.html"><span class="lang-en">Codebook</span><span class="lang-zh-hant">編碼手冊</span></a>
+          <a href="./ai-use.html" data-nav="ai-use.html"><span class="lang-en">AI use</span><span class="lang-zh-hant">AI 使用</span></a>
+        </nav>
+        <button class="language-toggle" type="button" data-language-toggle aria-label="Switch to Traditional Chinese">繁中</button>
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <header class="page-hero">
+        <p class="breadcrumb">
+          <a href="./index.html"><span class="lang-en">Overview</span><span class="lang-zh-hant">總覽</span></a>
+          <span aria-hidden="true"> / </span>
+          <span class="lang-en">Learning report</span>
+          <span class="lang-zh-hant">學習報告</span>
+        </p>
+        <h1>
+          <span class="lang-en">When repetition crosses into English</span>
+          <span class="lang-zh-hant">當疊詞跨越語言界線</span>
+        </h1>
+        <p>
+          <span class="lang-en">
+            A descriptive study of 557 reduplicative expressions in Arthur Waley's translation of
+            the Book of Songs, based on the WenQiao corpus.
+          </span>
+          <span class="lang-zh-hant">
+            本研究以文橋語料為基礎，描述 Arthur Waley《詩經》英譯本中 557 條疊詞用例的處理方式。
+          </span>
+        </p>
+      </header>
+
+      <div class="report-layout">
+        <nav class="report-toc" aria-label="Report contents">
+          <strong><span class="lang-en">Contents</span><span class="lang-zh-hant">目次</span></strong>
+          <a href="#origin"><span class="lang-en">1. Origin</span><span class="lang-zh-hant">1. 緣起</span></a>
+          <a href="#background"><span class="lang-en">2. Background</span><span class="lang-zh-hant">2. 背景</span></a>
+          <a href="#gap"><span class="lang-en">3. Gap</span><span class="lang-zh-hant">3. 研究缺口</span></a>
+          <a href="#questions"><span class="lang-en">4. Questions</span><span class="lang-zh-hant">4. 研究問題</span></a>
+          <a href="#method"><span class="lang-en">5. Method</span><span class="lang-zh-hant">5. 方法</span></a>
+          <a href="#analysis"><span class="lang-en">6. Analysis</span><span class="lang-zh-hant">6. 分析</span></a>
+          <a href="#conclusion"><span class="lang-en">7. Conclusion</span><span class="lang-zh-hant">7. 結論</span></a>
+          <a href="#reflection"><span class="lang-en">8. Reflection</span><span class="lang-zh-hant">8. 反思</span></a>
+          <a href="#references"><span class="lang-en">References</span><span class="lang-zh-hant">參考文獻</span></a>
+        </nav>
+
+        <article class="report-body">
+          <section class="report-section" id="origin">
+            <p class="eyebrow">01 · <span class="lang-en">Origin</span><span class="lang-zh-hant">緣起</span></p>
+            <h2><span class="lang-en">Why begin with a repeated sound?</span><span class="lang-zh-hant">為何從一個重複的聲音開始？</span></h2>
+            <div class="lang-en">
+              <p>
+                My starting point was a familiar line: 「關關雎鳩，在河之洲」. The repeated
+                <em>關關</em> is immediately perceptible in Chinese, but an English reader cannot
+                assume that the same kind of repetition will survive. The phrase drew my attention
+                to a larger question: when the form of a line is part of its meaning, what remains
+                of that form in translation?
+              </p>
+              <p>
+                I chose Arthur Waley's translation because it offers a coherent body of English
+                poetic renderings from one translator. WenQiao provides accessible chapter records
+                with Chinese segments and aligned English text, making it possible to return from a
+                general pattern to a particular source URL. The project therefore began not with a
+                wish to judge the translation, but with a need to make its choices visible.
+              </p>
+            </div>
+            <div class="lang-zh-hant">
+              <p>
+                我的起點是一句熟悉的詩：「關關雎鳩，在河之洲」。反覆出現的「關關」在中文裡立即可感，但英文讀者不能假定同一種重複形式會自然保留。這讓我想到一個更大的問題：當一行詩的形式本身參與意義時，翻譯還能保留多少形式？
+              </p>
+              <p>
+                我選擇 Arthur Waley 的譯本，是因為它提供由同一譯者完成的完整英文詩體處理。文橋則提供可存取的篇章記錄、中文句段與對應英文，使我能從整體模式回到具體來源網址。因此，本計劃並非從評價譯本出發，而是希望讓譯者的文本選擇變得可觀察。
+              </p>
+            </div>
+          </section>
+
+          <section class="report-section" id="background">
+            <p class="eyebrow">02 · <span class="lang-en">Background</span><span class="lang-zh-hant">背景</span></p>
+            <h2><span class="lang-en">Repetition is both sound and structure</span><span class="lang-zh-hant">疊詞同時是聲音，也是結構</span></h2>
+            <div class="lang-en">
+              <p>
+                Reduplication in the Book of Songs does many kinds of work. It can imitate a sound,
+                intensify a quality, sustain an emotion, mark a rhythmic unit, or create a relation
+                between adjacent lines. Translation studies offers several relevant lenses:
+                iconicity makes form–meaning resemblance visible (Nänny &amp; Fischer, 1999);
+                stylistic analysis attends to a text's observable wording (Boase-Beier, 2006);
+                compensation explains how a feature lost in one place may be recreated elsewhere
+                (Harvey, 1995); and descriptions of translation procedures clarify the difference
+                between direct wording and formal substitution (Vinay &amp; Darbelnet, 1995).
+              </p>
+              <p>
+                These concepts do not supply automatic labels. They help ask a more disciplined
+                question: what textual evidence licenses the statement that a repeated form has
+                been imitated, repeated, paraphrased, compensated for, or omitted?
+              </p>
+            </div>
+            <div class="lang-zh-hant">
+              <p>
+                《詩經》中的疊詞承擔多重功能：可以模擬聲音、強化性質、延續情緒、標記節奏單位，或在相鄰詩行間建立關係。翻譯研究提供幾種觀察角度：象似性讓形式與意義的呼應變得可見（Nänny &amp; Fischer, 1999）；文體分析關注文本中可觀察的措辭（Boase-Beier, 2006）；補償理論說明某處失去的特徵如何可能在另一處重建（Harvey, 1995）；翻譯程序研究則區分直接措辭與形式替換（Vinay &amp; Darbelnet, 1995）。
+              </p>
+              <p>
+                這些概念不會自動產生標籤，而是幫助我提出更嚴謹的問題：什麼文本證據足以支持「模仿」、「重複」、「意譯」、「補償」或「省略」的判斷？
+              </p>
+            </div>
+          </section>
+
+          <section class="report-section" id="gap">
+            <p class="eyebrow">03 · <span class="lang-en">Gap</span><span class="lang-zh-hant">研究缺口</span></p>
+            <h2><span class="lang-en">The missing link is inspectable evidence</span><span class="lang-zh-hant">缺少的是可核查的證據鏈</span></h2>
+            <div class="lang-en">
+              <p>
+                Discussions of poetry translation often name devices such as onomatopoeia,
+                repetition, or compensation without allowing a reader to move from the claim to all
+                the underlying examples. Conversely, a corpus interface may expose many sentence
+                pairs without a stable definition of what counts as a strategy. This project
+                addresses a practical and analytical gap: there is no transparent, item-level path
+                from an occurrence of a reduplicative form, through an explicit decision rule, to
+                the English wording and back to the source record.
+              </p>
+              <p>
+                The aim is not to claim that earlier scholarship has ignored repetition. Rather,
+                this coursework builds a small instrument that makes one translator's decisions
+                inspectable, countable, and open to challenge. Its limitation is equally part of
+                the design: one translator can reveal a translation style, but cannot support a
+                general history of English translations of the Book of Songs.
+              </p>
+            </div>
+            <div class="lang-zh-hant">
+              <p>
+                詩歌翻譯討論常提及擬聲、重複或補償等手法，卻未必讓讀者從結論回到全部具體例子。另一方面，語料介面可能展示大量句對，卻沒有穩定定義什麼算是一種策略。本計劃處理的是一個實用與分析上的缺口：目前缺少一條透明、可逐條追蹤的路徑，讓讀者從疊詞用例出發，經過明確判定規則，看到英文措辭，再返回來源記錄。
+              </p>
+              <p>
+                這不是說既有研究忽略了重複，而是本課程計劃建立一個小型工具，使單一譯者的選擇可被核查、計數與質疑。其限制也是設計的一部分：一位譯者能顯示一種翻譯風格，卻不足以支撐《詩經》英譯史的普遍結論。
+              </p>
+            </div>
+          </section>
+
+          <section class="report-section" id="questions">
+            <p class="eyebrow">04 · <span class="lang-en">Questions</span><span class="lang-zh-hant">研究問題</span></p>
+            <h2><span class="lang-en">Three questions, one shared evidence base</span><span class="lang-zh-hant">三個問題，共用一套證據</span></h2>
+            <ol class="research-question-list lang-en">
+              <li>Which of the five coded strategies dominate Waley's treatment of expressive reduplication?</li>
+              <li>How do strategy distributions differ across 國風, 小雅, 大雅, and 頌?</li>
+              <li>How do recurrent forms such as 悠悠, 肅肅, and 采采 vary with context and English wording?</li>
+            </ol>
+            <ol class="research-question-list lang-zh-hant">
+              <li>五種編碼策略中，哪一類在 Waley 對富表達功能疊詞的處理中最為常見？</li>
+              <li>國風、小雅、大雅與頌之間，策略分布有何差異？</li>
+              <li>「悠悠」、「肅肅」、「采采」等反覆出現的形式，如何隨語境與英文措辭而變化？</li>
+            </ol>
+            <p class="lang-en">
+              The three questions correspond to the site's three analytical scales: overall
+              hierarchy, section-level distribution, and lexical context. The data table supplies
+              the common evidence base for all three.
+            </p>
+            <p class="lang-zh-hant">
+              這三個問題對應網站的三種分析尺度：整體層級、篇類分布與詞彙語境。資料表則為三者提供共同的證據基礎。
+            </p>
+          </section>
+
+          <section class="report-section" id="method">
+            <p class="eyebrow">05 · <span class="lang-en">Method</span><span class="lang-zh-hant">方法</span></p>
+            <h2><span class="lang-en">From a traceable source to a reproducible code</span><span class="lang-zh-hant">從可追溯來源到可重現編碼</span></h2>
+            <div class="lang-en">
+              <p>
+                The corpus was collected from the Book of Songs records on WenQiao and restricted to
+                Arthur Waley's translation. The unit is one occurrence of an expressive AA
+                reduplicative form inside an aligned Chinese–English segment. Personal names,
+                accidental character repetition, and forms without a discernible expressive
+                function were excluded. Each retained record keeps its chapter, group ID, segment
+                ID, occurrence number, source URL, translation, key term, strategy, section, and
+                verification status.
+              </p>
+              <p>
+                A 30-entry pilot used fixed seed <strong>20261127</strong> to test the five
+                categories before coding the full set. A later manual-check sample used fixed seed
+                <strong>20261130</strong>. Fifty entries remain marked <code>human_checked =
+                yes</code>. During source review, four sampled candidates had no reliable aligned
+                Waley translation; those entries and twelve associated records tied to unusable
+                passages were removed rather than forced into the “omission” category. The final
+                50-entry review log records 45 entries as correct and five as corrected after
+                review. This is not a claim that all 557 records are perfect; it records exactly
+                what was checked and what was changed.
+              </p>
+              <p>
+                The codebook uses five mutually exclusive main categories. The decision order is:
+                onomatopoeic correspondence, formal repetition, omission, prosodic compensation,
+                then semantic literal. “Omission” is considered only after alignment is secure;
+                “compensation” requires a specific rhyme, alliteration, parallelism, stress, or
+                rhythm feature; and “literal” is the fallback when ordinary lexical meaning remains
+                without stronger formal evidence. The full definitions, positive cases, negative
+                cases, boundary cases, and version log are published on the Codebook page.
+              </p>
+            </div>
+            <div class="lang-zh-hant">
+              <p>
+                語料取自文橋《詩經》記錄，並限定為 Arthur Waley 譯本。分析單位是已對齊中英句段中一個具表達功能的 AA 型疊詞用例。人名、偶然重字，以及難以辨認表達功能的重字均不納入。每筆保留記錄包含篇章、group ID、segment ID、出現序號、來源網址、譯文、關鍵疊詞、策略、篇類與核驗狀態。
+              </p>
+              <p>
+                在編碼完整語料前，先以固定種子 <strong>20261127</strong> 抽取 30 條進行試測。其後的人工核驗樣本使用固定種子 <strong>20261130</strong>。最終有 50 條標記為 <code>human_checked = yes</code>。來源複查中，4 條抽樣候選沒有可靠的 Waley 對應譯文；這些詞條及 12 條與不可用句段相關的記錄被刪除，而非勉強歸入「省略」。最終 50 條核驗表記錄 45 條為正確、5 條經修正。這不表示 557 條全部完美，而是如實記錄已檢查與已修改的範圍。
+              </p>
+              <p>
+                編碼手冊採用五個互斥的主要類別。判定順序為：擬聲對應、形式重複、省略、韻律補償、語義直譯。「省略」只會在對齊確認後考慮；「補償」必須指出具體的押韻、頭韻、排比、重音或節奏特徵；若普通詞義仍存在而無更強形式證據，才記為「語義直譯」。完整定義、正例、反例、邊界案例與版本記錄均刊於編碼手冊頁。
+              </p>
+            </div>
+
+            <div class="report-figure" id="report-strategy-figure">
+              <div class="report-figure-heading">
+                <span>Report snapshot A</span>
+                <h3><span class="lang-en">Five-strategy profile</span><span class="lang-zh-hant">五類策略總覽</span></h3>
+              </div>
+              <div id="report-strategy-bars" class="mini-bars" role="img" aria-label="Strategy distribution in the full corpus"></div>
+              <p class="report-figure-caption">
+                <span class="lang-en">Question: How are the five strategies distributed in the full corpus?</span>
+                <span class="lang-zh-hant">研究問題：五種策略在完整語料中如何分布？</span>
+              </p>
+            </div>
+          </section>
+
+          <section class="report-section" id="analysis">
+            <p class="eyebrow">06 · <span class="lang-en">Analysis</span><span class="lang-zh-hant">分析</span></p>
+            <h2><span class="lang-en">Meaning is usually retained; form usually is not</span><span class="lang-zh-hant">意義多被保留，形式多被改寫</span></h2>
+
+            <table class="report-table">
+              <caption class="sr-only">Strategy counts in the full corpus</caption>
+              <thead>
+                <tr>
+                  <th scope="col"><span class="lang-en">Strategy</span><span class="lang-zh-hant">策略</span></th>
+                  <th scope="col"><span class="lang-en">Entries</span><span class="lang-zh-hant">詞條</span></th>
+                  <th scope="col"><span class="lang-en">Share</span><span class="lang-zh-hant">比例</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row"><span class="lang-en">Semantic literal (LIT)</span><span class="lang-zh-hant">語義直譯（LIT）</span></th><td>441</td><td>79.2%</td></tr>
+                <tr><th scope="row"><span class="lang-en">Onomatopoeic correspondence (ONO)</span><span class="lang-zh-hant">擬聲對應（ONO）</span></th><td>50</td><td>9.0%</td></tr>
+                <tr><th scope="row"><span class="lang-en">Formal repetition (REP)</span><span class="lang-zh-hant">形式重複（REP）</span></th><td>26</td><td>4.7%</td></tr>
+                <tr><th scope="row"><span class="lang-en">Prosodic compensation (RHY)</span><span class="lang-zh-hant">韻律補償（RHY）</span></th><td>23</td><td>4.1%</td></tr>
+                <tr><th scope="row"><span class="lang-en">Omission (OMI)</span><span class="lang-zh-hant">省略（OMI）</span></th><td>17</td><td>3.1%</td></tr>
+              </tbody>
+            </table>
+
+            <div class="lang-en">
+              <p>
+                <strong>Strategy landscape by canonical section (interactive treemap).</strong> The
+                treemap shows that semantic literal is the largest area in every section: 168 of
+                220 Airs entries (76.4%), 154 of 190 Minor Odes (81.1%), 69 of 80 Major Odes
+                (86.2%), and 50 of 67 Hymns (74.6%). In other words, Waley frequently changes a
+                repeated Chinese form into an ordinary English lexical choice rather than preserving
+                a repeated surface shape. The hierarchical view also prevents a misleading reading
+                of the total: the hundreds of literal cases do not erase smaller but analytically
+                important pockets of sound and form.
+              </p>
+              <p>
+                <strong>Frequent forms across the four sections (interactive heatmap).</strong> The
+                heatmap moves from section totals to recurrent lexical items. 悠悠 occurs 15 times,
+                mainly in the Airs (13), and is coded semantic literal 13 times; 采采 occurs 9 times,
+                entirely in the Airs, and is literal in all 9. By contrast, 肅肅 occurs 13 times
+                across all four sections, but its treatment is split between onomatopoeic
+                correspondence (5) and semantic literal (8). This variation is the clearest
+                evidence that a Chinese form does not map mechanically to a single English
+                strategy. A high-frequency label can hide sharp contextual differences until the
+                user opens the underlying cases.
+              </p>
+              <p>
+                <strong>Bilingual KWIC (interactive keyword-in-context viewer).</strong> The KWIC
+                view returns each row to wording. 悠悠 in 「悠悠我思」 becomes “Long, long my
+                thoughts” (TB-052, formal repetition), while 泛泛 in 「泛泛其景」 becomes “Floating,
+                floating far away” (TB-068, also formal repetition). 呦呦 in 「呦呦鹿鳴」 is
+                rendered “Yu, yu, cry the deer” (TB-221, onomatopoeic correspondence). These are not
+                interchangeable translations of a fixed dictionary item; they are contextual
+                responses to sound, image, emotion, and line rhythm.
+              </p>
+              <p>
+                The section comparison also reveals descriptive differences. Onomatopoeic
+                correspondence is proportionally most visible in the Hymns (9/67, 13.4%) and Minor
+                Odes (19/190, 10.0%), against 1/80 (1.2%) in Major Odes. Repetition strategies are
+                not evenly distributed, but the data cannot explain why: genre, content, source
+                alignment, and Waley's editorial decisions may all contribute. The appropriate
+                conclusion is therefore distributional, not causal.
+              </p>
+            </div>
+            <div class="lang-zh-hant">
+              <p>
+                <strong>篇類中的翻譯策略版圖（可互動樹狀圖）。</strong> 樹狀圖顯示，語義直譯在每個篇類中都是最大區域：國風 168／220 條（76.4%）、小雅 154／190 條（81.1%）、大雅 69／80 條（86.2%）、頌 50／67 條（74.6%）。換言之，Waley 經常把中文的重複形式改寫為普通的英文詞彙選擇，而非保留表層重複形狀。層級視圖也避免誤讀總量：大量語義直譯並不會抹去較少但具分析意義的聲音與形式案例。
+              </p>
+              <p>
+                <strong>四個篇類中的高頻疊詞（可互動熱圖）。</strong> 熱圖從篇類總量轉向反覆出現的詞項。「悠悠」共 15 次，主要見於國風（13 次），其中 13 次編為語義直譯；「采采」共 9 次，全部見於國風，且 9 次均為語義直譯。相比之下，「肅肅」共 13 次，分布於四個篇類，但處理分為擬聲對應（5 次）與語義直譯（8 次）。這是最清楚的可見證據，說明中文形式不會機械地對應單一英文策略；單看高頻標籤，會掩蓋語境中的明顯差異。
+              </p>
+              <p>
+                <strong>雙語關鍵詞語境（可互動 KWIC 檢視器）。</strong> KWIC 視圖把每一筆帶回具體措辭。「悠悠我思」中的「悠悠」譯為 “Long, long my thoughts”（TB-052，形式重複）；「泛泛其景」中的「泛泛」譯為 “Floating, floating far away”（TB-068，形式重複）；「呦呦鹿鳴」中的「呦呦」譯為 “Yu, yu, cry the deer”（TB-221，擬聲對應）。這些不是固定詞典項目的互換譯法，而是對聲音、意象、情緒與詩行節奏的語境回應。
+              </p>
+              <p>
+                篇類比較亦顯示描述性差異：擬聲對應在頌（9／67，13.4%）與小雅（19／190，10.0%）所佔比例較高，大雅則為 1／80（1.2%）。各類重複策略並非平均分布，但資料本身不能解釋原因：文類、內容、來源對齊與 Waley 的編輯決定都可能有關。因此，恰當的結論只能是分布性的，而非因果性的。
+              </p>
+            </div>
+
+            <div class="report-figure" id="report-section-figure">
+              <div class="report-figure-heading">
+                <span>Report snapshot B</span>
+                <h3><span class="lang-en">Strategy shares by section</span><span class="lang-zh-hant">各篇類的策略比例</span></h3>
+              </div>
+              <div id="report-section-bars" class="stacked-bars" role="img" aria-label="Strategy shares by canonical section"></div>
+              <div id="report-section-legend" class="chart-legend"></div>
+              <p class="report-figure-caption">
+                <span class="lang-en">Question: How does each canonical section combine the five translation strategies?</span>
+                <span class="lang-zh-hant">研究問題：各篇類如何組合五種翻譯策略？</span>
+              </p>
+            </div>
+          </section>
+
+          <section class="report-section" id="conclusion">
+            <p class="eyebrow">07 · <span class="lang-en">Conclusion</span><span class="lang-zh-hant">結論</span></p>
+            <h2><span class="lang-en">A translation pattern is a set of contextual decisions</span><span class="lang-zh-hant">翻譯模式是一組語境決定</span></h2>
+            <div class="lang-en">
+              <p>
+                The project achieved three connected results. First, it built a traceable corpus of
+                557 short entries, exceeding the course requirement of 500. Second, it produced a
+                five-category codebook and applied it consistently enough to support filtering,
+                comparison, and manual checking. Third, it turned the dataset into a navigable
+                argument: hierarchy, distribution, and bilingual context each answer a different
+                part of the same question.
+              </p>
+              <p>
+                The main finding is that Waley's translation most often preserves the semantic and
+                affective force of a reduplicative form through ordinary English wording, while
+                surface repetition is preserved less often. Yet the minority strategies matter.
+                Onomatopoeia, formal repetition, prosodic compensation, and omission are the places
+                where the translation most visibly negotiates the tension between sound and sense.
+                The highest-frequency forms also show that even a single translator's treatment
+                changes with context.
+              </p>
+            </div>
+            <div class="lang-zh-hant">
+              <p>
+                本計劃得到三個相互連結的成果。第一，建立了 557 條可追溯短詞條的語料庫，超過課程 500 條要求。第二，完成五類編碼手冊，並以足夠一致的規則支持篩選、比較與人工核驗。第三，把資料轉化為可導航的論證：層級、分布與雙語語境各自回答同一問題的不同部分。
+              </p>
+              <p>
+                主要發現是：Waley 最常以普通英文措辭保留疊詞的語義與情感力度，表層重複形式的保留相對少見。然而，少數策略同樣重要。擬聲、形式重複、韻律補償與省略，正是譯文最明顯協商聲音與意義張力的地方。高頻形式的差異也說明，即使只有一位譯者，處理方式仍會隨語境改變。
+              </p>
+            </div>
+          </section>
+
+          <section class="report-section" id="reflection">
+            <p class="eyebrow">08 · <span class="lang-en">Reflection</span><span class="lang-zh-hant">反思</span></p>
+            <h2><span class="lang-en">What AI could build, and what it could not decide</span><span class="lang-zh-hant">AI 能建構什麼，不能替我決定什麼</span></h2>
+            <div class="lang-en">
+              <p>
+                The hardest part was not producing a website. It was making source alignment and
+                category boundaries reliable. A repeated form can look obvious in isolation, yet
+                the English text may be truncated, shifted to another segment, or semantically
+                ambiguous. Boundary cases such as 肅肅 and 悠悠 required reading the surrounding
+                line, checking the source record, and deciding whether a repeated English phrase
+                was meaningful repetition or merely accidental wording. The codebook changed when
+                those problems became visible.
+              </p>
+              <p>
+                AI could collect and normalise the data, draft code, produce the interface, suggest
+                labels, and check internal counts. It could not certify an alignment merely because
+                two strings appeared on the same page. It also could not make the final interpretive
+                judgment about whether a translation preserved an image, sound, or emotional force.
+                Those decisions required the human check, and errors found there changed the data.
+              </p>
+              <p>
+                If I repeated the project, I would begin with a smaller set of fully verified
+                examples before expanding; record why each excluded record was excluded; and
+                re-code a sample after a break to estimate internal consistency. A future version
+                could compare two translators, but this study deliberately limits itself to Waley
+                so that the corpus supports a controlled description of one translation style.
+              </p>
+            </div>
+            <div class="lang-zh-hant">
+              <p>
+                最困難的並不是製作網站，而是讓來源對齊與類別邊界可靠。一個疊詞看似明顯，英文卻可能被截斷、錯置到另一句段，或語義本身具有歧義。「肅肅」、「悠悠」等邊界案例，需要閱讀上下文、核對來源記錄，並判斷英文中的重複短語是有意義的形式重複，或只是偶然措辭。當這些問題浮現時，編碼手冊也隨之修訂。
+              </p>
+              <p>
+                AI 能協助蒐集與整理資料、草擬程式、製作介面、提出標籤建議及檢查內部計數；但它不能只因兩個字串出現在同一頁面，就證明兩者可靠對齊，也不能替我做最後的詮釋判斷：某個譯法是否保留意象、聲音或情感力度。這些決定必須依靠人工核驗，而核驗中發現的錯誤也實際改變了資料。
+              </p>
+              <p>
+                若重新進行計劃，我會先建立一組較小但完全核實的例子，再擴充語料；逐條記錄排除原因；並在隔一段時間後重編樣本，以估計內部一致性。未來版本可以比較兩位譯者，但本研究刻意限定 Waley，使語料能支持對單一翻譯風格的受控描述。
+              </p>
+            </div>
+          </section>
+
+          <section class="report-section" id="references">
+            <p class="eyebrow"><span class="lang-en">References</span><span class="lang-zh-hant">參考文獻</span></p>
+            <h2><span class="lang-en">Works cited</span><span class="lang-zh-hant">引用文獻</span></h2>
+            <ul class="reference-list">
+              <li>Baker, M. (2011). <em>In Other Words: A Coursebook on Translation</em> (2nd ed.). Routledge.</li>
+              <li>Boase-Beier, J. (2006). <em>Stylistic Approaches to Translation</em>. Routledge.</li>
+              <li>Harvey, K. (1995). A descriptive framework for compensation. <em>The Translator, 1</em>(1), 65–86. https://doi.org/10.1080/13556509.1995.10798950</li>
+              <li>Hervey, S., &amp; Higgins, I. (1992). <em>Thinking Translation: A Course in Translation Method, French to English</em>. Routledge.</li>
+              <li>Holmes, J. S. (1988). <em>Translated! Papers on Literary Translation and Translation Studies</em>. Rodopi.</li>
+              <li>Nänny, M., &amp; Fischer, O. (Eds.). (1999). <em>Form Miming Meaning: Iconicity in Language and Literature</em>. John Benjamins.</li>
+              <li>Vinay, J.-P., &amp; Darbelnet, J. (1995). <em>Comparative Stylistics of French and English: A Methodology for Translation</em> (J. C. Sager &amp; M.-J. Hamel, Trans.). John Benjamins. (Original work published 1958)</li>
+              <li>Waley, A. (Trans.). (1937). <em>The Book of Songs</em>. George Allen &amp; Unwin.</li>
+              <li>WenQiao 文橋. (n.d.). <em>Book of Songs / 詩經</em>. Retrieved 27 November 2026, from https://wenqiao.top/browse/shijing</li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Repetition across the Book of Songs · 《詩經》疊詞英譯辨析</strong>
+          <p class="footer-credit">
+            <span class="lang-en">Short translation excerpts are attributed to Arthur Waley through WenQiao; rights remain with their respective holders.</span>
+            <span class="lang-zh-hant">譯文短篇節錄標明 Arthur Waley 並經文橋存取；相關權利仍屬原權利人。</span>
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="./explorer.html"><span class="lang-en">Corpus explorer</span><span class="lang-zh-hant">語料探索</span></a>
+          <a href="./codebook.html"><span class="lang-en">Codebook</span><span class="lang-zh-hant">編碼手冊</span></a>
+          <a href="./ai-use.html"><span class="lang-en">AI declaration</span><span class="lang-zh-hant">AI 使用聲明</span></a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
